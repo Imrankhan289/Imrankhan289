@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Imran Khan 👋
 
-<!--
-**Imrankhan289/Imrankhan289** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Frontend Developer | Full Stack Web Development Student
 
-Here are some ideas to get you started:
+I'm a passionate Frontend Developer from Pakistan, currently learning Full Stack Web Development at Saylani Mass IT Training (SMIT).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building responsive, user-friendly web applications and continuously improving my programming skills by working on real-world projects.
+
+## 💻 Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React.js
+- Tailwind CSS
+- Git & GitHub
+- Responsive Web Design
+
+## 📚 Currently Learning
+
+- Node.js
+- Express.js
+- MongoDB
+- Full Stack Web Development (SMIT)
+
+## 🚀 Featured Projects
+
+### 🛒 Flipkart UI Clone
+Responsive Flipkart homepage built using HTML and CSS.
+
+### 🎮 Tic Tac Toe Game
+Interactive Tic Tac Toe game built using HTML, CSS and JavaScript.
+
+### ✊ Rock Paper Scissors Game
+Fun browser game built using HTML, CSS and JavaScript.
+
+## 🎯 Career Goal
+
+My goal is to become a Full Stack Web Developer and contribute to building modern, scalable web applications.
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/imrankhan363
+- GitHub: https://github.com/Imrankhan289
+- Email: imranyousafzai363@gmail.com
